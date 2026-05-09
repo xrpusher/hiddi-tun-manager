@@ -1,0 +1,39 @@
+# Build artifacts
+build/
+build_*/
+dist/
+dist_*/
+*.zip
+*.rar
+*.7z
+
+# Python caches
+__pycache__/
+*.pyo
+*.pyd
+
+# Local runtime and user data
+manager_data/*
+!manager_data/scripts/
+!manager_data/scripts/*.ps1
+!manager_data/.gitkeep
+
+# Secrets and generated VPN profiles
+manager_data/settings.json
+manager_data/configs/
+manager_data/cache/
+manager_data/control/
+manager_data/logs/
+manager_data/rule_sets/
+manager_data/HiddifyRuntime/
+
+# Local backups / generated variants
+*.bak*
+*.tmp
+*.log
+
+# IDE / OS noise
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
